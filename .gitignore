@@ -1,0 +1,22 @@
+# Sanal ortam
+.venv/
+venv/
+env/
+
+# Python onbellek dosyalari
+__pycache__/
+*.pyc
+
+# Jupyter otomatik kayit klasoru
+.ipynb_checkpoints/
+
+# Gizli bilgiler
+.env
+
+# MLflow dosyalari (model kayitlari bilgisayarda kalir)
+mlflow.db
+mlartifacts/
+mlruns/
+
+# Yedek klasoru
+yedek/
